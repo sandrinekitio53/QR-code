@@ -1,0 +1,19 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-size: 15px;
+    background: hsl(212, 45%, 89%);
+}
+.container{
+    width: 20%;
+    border-radius: 12px;
+    padding: 2%;
+    text-align: center;
+    background: white;
+}
+img{
+    width: 100%;
+    border-radius: 6px;
+}
